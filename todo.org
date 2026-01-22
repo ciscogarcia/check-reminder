@@ -1,0 +1,11 @@
+* Check reminder
+** Add database
+** Add database table for Payer
+** Add database table for Check
+** Build react frontend
+** Embed react frontend
+** Server react frontend
+** Create /auth fe route
+- Set cookie if auth succeeds
+** Create /report fe route
+- Check cookie for auth
